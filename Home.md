@@ -109,11 +109,10 @@ Le détail (user stories, tâches de type **SW** logiciel, **HW** matériel, **T
 - Bonus : cellule de charge avec module HX711 pour détecter le verre
 - Boutons poussoirs : voir 6.4
 
-#### 6.3 Actionneurs et Caméra
+#### 6.3 Actionneurs
 - 4 pompes péristaltiques 12 V (environ 250 à 300 mA chacune), une par récipient, tuyau silicone alimentaire
 - Module 4 relais à optocoupleurs : marche / arrêt uniquement, **pas de PWM**. Le dosage se fait par la durée de marche (volume = débit × temps, calibration en ml/s)
 - LED d'état et écran OLED I²C
-- Caméra : **/** (non prévue)
 
 LED d'état (proposition) : prête = vert fixe, préparation = orange clignotant, verre prêt = vert clignotant, erreur = rouge, nettoyage = bleu ou violet.
 
