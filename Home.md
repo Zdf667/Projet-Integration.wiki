@@ -191,6 +191,11 @@ Projet-Integration/
 
 Maquette de l'application : **/**
 
+**Shéma électronique :**
+
+<img width="918" height="1126" alt="image" src="https://github.com/user-attachments/assets/d680c5f3-8649-409a-b161-35326720851c" />
+
+
 ## 9. Testing
 
 - Tests automatiques sur PC : `python3 tests/test_sur_pc.py` (stockage, validation des recettes, cocktails réalisables, pages web)
