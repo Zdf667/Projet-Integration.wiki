@@ -197,6 +197,11 @@ Maquette de l'application : **/**
 - Test à l'eau avant les vrais ingrédients
 - Tests sur la vraie Pico : Wi-Fi, mémoire, relais, calibration des pompes
 - Précision du dosage : écart ≤ 5 %
+- Test du débit des pompes
+  - Pompe 1 : 123,75 ml/min
+  - Pompe 2 : 160,98 ml/min
+  - Pompe 3 : 110,00 ml/min
+  - Pompe 4 : 141,03 ml/min
 
 ## 10. Sécurité
 
