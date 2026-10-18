@@ -191,9 +191,9 @@ Projet-Integration/
 
 Maquette de l'application : **/**
 
-**Shéma électronique :**
+**Schéma électronique :**
 
-<img width="918" height="1126" alt="image" src="https://github.com/user-attachments/assets/d680c5f3-8649-409a-b161-35326720851c" />
+<img width="918" height="1126" alt="Image schéma électronique" src="https://github.com/user-attachments/assets/d680c5f3-8649-409a-b161-35326720851c" />
 
 
 ## 9. Testing
