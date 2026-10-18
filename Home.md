@@ -196,12 +196,26 @@ Maquette de l'application : **/**
 - Tests automatiques sur PC : `python3 tests/test_sur_pc.py` (stockage, validation des recettes, cocktails réalisables, pages web)
 - Test à l'eau avant les vrais ingrédients
 - Tests sur la vraie Pico : Wi-Fi, mémoire, relais, calibration des pompes
-- Précision du dosage : écart ≤ 5 %
-- Test du débit moyen des pompes
-  - Pompe 1 : 133,75 ml/min
-  - Pompe 2 : 139,41 ml/min
-  - Pompe 3 : 137,20 ml/min
-  - Pompe 4 : 141,03 ml/min
+- Précision du dosage : écart ≤ 5 %  
+### Procédure de test et calibration des pompes
+
+Pour vérifier et calibrer le débit de chaque pompe, la méthode empirique suivante a été appliquée :
+
+1. **Préparation du matériel :**
+   - Une bouteille étalon de **330 ml** remplie d'eau.
+   - Une gourde de récupération.
+   - Un raccordement des deux récipients via deux tuyaux reliés à la pompe testée.
+
+2. **Protocole de mesure :**
+   - Lancement de la pompe pour vider entièrement la bouteille de 330 ml dans la gourde.
+   - Chronométrage précis du temps nécessaire pour transférer l'intégralité du volume.
+   - Calcul du débit moyen (en ml/min et ml/s) à partir des résultats obtenus.
+
+3. **Test du débit moyen des pompes :**
+   - Pompe 1 : 133,75 ml/min (2,23 ml/s)
+   - Pompe 2 : 139,41 ml/min (2,32 ml/s)
+   - Pompe 3 : 137,20 ml/min (2,29 ml/s)
+   - Pompe 4 : 141,03 ml/min (2,35 ml/s)
 
 ## 10. Sécurité
 
