@@ -5,10 +5,7 @@
 *Étudiant responsable :* Thomas Charlier
 
 - Liste des US choisies :
-  - US1.1 : enregistrer l'ingrédient de chaque récipient
-  - US1.2 : changer un ingrédient (mode administrateur)
-  - US2.1 : catalogue de recettes et cocktails réalisables
-  - US3.5 : construire la machine (châssis, boîtier, assemblage)
+  - US0.1 – Choisir l'architecture et le matériel(https://github.com/Zdf667/Projet-Integration/issues/8) 
 - Total de points : les points de chaque US sont dans le GitHub Project.
 - Aspects intéressants du déroulement : le groupe a décidé de remplacer l'arrêt d'urgence (US3.4) par US1.2 pour avoir vite une page web avec un mode utilisateur et un mode administrateur. Il a aussi choisi des relais plutôt que des MOSFET pour piloter les pompes.
 - Points de désaccord : aucun désaccord important. Le choix entre relais et MOSFET a demandé un peu de discussion, car les relais ne permettent pas de régler la vitesse des pompes.
