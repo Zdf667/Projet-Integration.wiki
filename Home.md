@@ -8,7 +8,7 @@ Bienvenue dans le wiki du projet **One Cocktail**, la machine à cocktails conne
 
 **Idée** : rendre les soirées entre étudiants plus animées grâce à un bar à cocktails.
 
-Le cahier des charges complet est sur la page [Cahier des charges](Cahier-des-charges).
+
 
 > Les sections marquées **/** sont à compléter plus tard.
 
