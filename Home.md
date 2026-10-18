@@ -61,15 +61,15 @@ Lien du GitHub Project : https://github.com/users/Zdf667/projects/2
 
 **Epics**
 
-| Epic | Contenu | Sprints |
+| Epic | Contenu |
 |---|---|---|
-| E0 | Cadrage et documentation | 1 |
-| E1 | Configuration des ingrédients | 2 |
-| E2 | Catalogue et conseils | 2 et 3 |
-| E3 | Préparation et dosage | 1 et 2 |
-| E4 | Interfaces et modes | 2 et 3 |
-| E5 | Nettoyage et sécurité | 1 et 3 |
-| E6 | Bonus (démo) | démo |
+| E0 | Cadrage et documentation |
+| E1 | Configuration des ingrédients |
+| E2 | Catalogue et conseils |
+| E3 | Préparation et dosage |
+| E4 | Interfaces et modes |
+| E5 | Nettoyage et sécurité |
+| E6 | Bonus (démo) |
 
 Le détail (user stories, tâches de type **SW** logiciel, **HW** matériel, **TEST**, **DOC**) est suivi dans le GitHub Project.
 
