@@ -19,7 +19,6 @@
 - [17. Ressources](Home#17-ressources)
 - [18. Résumés personnels](Home#18-résumés-personnels)
 
-[Cahier des charges](Cahier-des-charges)
 
 **Sprints**
 
