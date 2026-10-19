@@ -118,7 +118,7 @@ LED d'état (proposition) : prête = vert fixe, préparation = orange clignotant
 
 #### 6.4 Composants électroniques et câblage
 
-![Schéma électrique version relais](images/schema_electrique_relais.png)
+<img width="500" alt="Schéma électrique version relais" src="https://github.com/user-attachments/assets/d680c5f3-8649-409a-b161-35326720851c" />
 
 | Composant | Détail |
 |---|---|
@@ -150,6 +150,14 @@ Points d'attention : contact câblé en COM + NO (pompe arrêtée si la Pico pla
 ## 8. Architecture et schémas
 
 **Flux général** : téléphone → Wi-Fi → Pico W → relais → pompes → tuyaux vers le verre.
+
+**Schéma d'architecture**
+
+![Schéma d'architecture](images/schema_architecture.png)
+
+**Schéma hydraulique** (4 pompes, 4 boissons, un verre)
+
+![Schéma hydraulique](images/schema_hydraulique.png)
 
 **Pages de l'application**
 
@@ -189,7 +197,11 @@ Projet-Integration/
 └── README.md
 ```
 
-Maquette de l'application : **/**
+**Maquettes de l'application**
+
+| Mode utilisateur | Mode administrateur |
+|---|---|
+| ![Mode utilisateur](images/mode_USER.png) | ![Mode administrateur](images/mode_ADMIN.png) |
 
 **Schéma électronique :**
 
