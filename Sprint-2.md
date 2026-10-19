@@ -4,7 +4,7 @@ Dates : du 6 octobre 2026 au 15 octobre 2026
 
 ## A. Sprint Planning Meeting
 
-*Étudiant responsable :* Thomas Charlier
+*Étudiant responsable :* Sofiane Amqrane
 
 - Liste des US choisies (toutes terminées) :
 
@@ -12,7 +12,7 @@ Dates : du 6 octobre 2026 au 15 octobre 2026
 |---|---|---|---|
 | US0.1 | Choisir l'architecture et le matériel | 3 | toute l'équipe |
 | US0.2 | Produire les schémas | 3 | Cyrilsch3, SofianeAmqrane |
-| US0.3 | Mettre en place le dépôt et le banc de test | 2 | / |
+| US0.3 | Mettre en place le dépôt et le banc de test | 2 | Zdf667, Cyrilsch3 |
 | US1.1 | Enregistrer les ingrédients sur la page web | 3 | thomas40404 |
 | US1.2 | Changer un ingrédient | 2 | thomas40404 |
 | US2.1 | Recettes préenregistrées | 0,5 | thomas40404 |
@@ -53,7 +53,7 @@ Dates : du 6 octobre 2026 au 15 octobre 2026
 
 ## D. Sprint Rétrospective
 
-*Étudiant responsable :* Thomas Charlier
+*Étudiant responsable :* Daniel Gokalp
 
 - Déroulement du sprint : les 8 US prévues sont terminées. Le projet avance sur le logiciel et sur le matériel en même temps.
 - Vélocité prévue : 20,5 points prévus et 20,5 points terminés. Les heures réelles ne sont saisies que pour 4 US (7,5 h) : à compléter dans le GitHub Project pour comparer avec les 58 h estimées.
