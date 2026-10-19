@@ -12,7 +12,7 @@ Dates : du 6 octobre 2026 au 15 octobre 2026
 |---|---|---|---|
 | US0.1 | Choisir l'architecture et le matériel | 3 | toute l'équipe |
 | US0.2 | Produire les schémas | 3 | Cyrilsch3, SofianeAmqrane |
-| US0.3 | Mettre en place le dépôt et le banc de test | 2 | Zdf667 |
+| US0.3 | Mettre en place le dépôt et le banc de test | 2 | Zdf667, Cyrilsch3 |
 | US1.1 | Enregistrer les ingrédients sur la page web | 3 | thomas40404 |
 | US1.2 | Changer un ingrédient | 2 | thomas40404 |
 | US2.1 | Recettes préenregistrées | 0,5 | thomas40404 |
