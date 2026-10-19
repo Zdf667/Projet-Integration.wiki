@@ -18,8 +18,9 @@ Dates : du 6 octobre 2026 au 15 octobre 2026
 | US2.1 | Recettes préenregistrées | 0,5 | thomas40404 |
 | US2.2 | Voir les cocktails réalisables | 2 | NiZuuuu, thomas40404 |
 | US3.2 | Calibrer les pompes | 5 | NiZuuuu, Zdf667 |
+| US5.3 | Matériaux alimentaires | 2 | / |
 
-- Total de points : 20,5 points (58 heures estimées).
+- Total de points : 22,5 points (63 heures estimées).
 - Aspects intéressants du déroulement : le matériel est arrivé, donc le groupe a pu avancer en parallèle sur trois fronts : les schémas et le banc de test, la page web sur la Pico, et la calibration des pompes.
 - Points de désaccord : aucun désaccord important. Comme les relais ne règlent pas la vitesse des pompes, le dosage se fera avec la durée de marche, d'où l'importance de mesurer le débit réel.
 
@@ -55,8 +56,8 @@ Dates : du 6 octobre 2026 au 15 octobre 2026
 
 *Étudiant responsable :* Daniel Gokalp
 
-- Déroulement du sprint : les 8 US prévues sont terminées. Le projet avance sur le logiciel et sur le matériel en même temps.
-- Vélocité prévue : 20,5 points prévus et 20,5 points terminés. Les heures réelles ne sont saisies que pour 4 US (7,5 h) : à compléter dans le GitHub Project pour comparer avec les 58 h estimées.
+- Déroulement du sprint : les 9 US prévues sont terminées. Le projet avance sur le logiciel et sur le matériel en même temps.
+- Vélocité prévue : 22,5 points prévus et 22,5 points terminés. Les heures réelles ne sont saisies que pour 4 US (7,5 h) : à compléter dans le GitHub Project pour comparer avec les 63 h estimées.
 - Ce qui a bien fonctionné : le découpage en US, les tests sur PC, les schémas qui ont clarifié le fonctionnement et la méthode simple pour mesurer le débit.
 - Ce qu'il faut changer : saisir les heures réelles au fur et à mesure, et tester plus tôt sur la vraie Pico avec les 4 pompes branchées ensemble sur le module de commande.
 - Pistes pour le sprint 3 : répartir les tâches dès le début du sprint et commencer par le pilotage des pompes (US3.1).
