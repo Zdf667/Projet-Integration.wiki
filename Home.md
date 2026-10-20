@@ -51,7 +51,7 @@ Un seul appareil connecté à la fois.
 - Hygiène : matériaux alimentaires (silicone) pour tout ce qui touche le liquide
 - Sécurité : séparation stricte entre liquide et électronique (boîtier étanche, bac de rétention)
 
-**Livrables** : machine fonctionnelle et démonstration, schémas (architecture, circuit hydraulique, électrique), code sur GitHub, liste du matériel, procédures de calibration et de nettoyage, README et documentation.
+**Livrables** : machine fonctionnelle et démonstration, schémas (architecture, circuit hydraulique, câblage électrique), code sur GitHub, liste du matériel, procédures de calibration et de nettoyage, README et documentation.
 
 ## 3. Backlog et gestionnaire de tâches
 
@@ -158,6 +158,10 @@ Points d'attention : contact câblé en COM + NO (pompe arrêtée si la Pico pla
 **Schéma hydraulique** (4 pompes, 4 boissons, un verre)
 
 ![Schéma hydraulique](images/schema_hydraulique.png)
+
+**Schéma de câblage** (relais, pompes, ruban LED, Pico 2 W) : [version PDF](images/schema_cablage.pdf)
+
+![Schéma de câblage](images/schema_cablage.png)
 
 **Pages de l'application**
 
