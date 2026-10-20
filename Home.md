@@ -112,9 +112,9 @@ Le détail (user stories, tâches de type **SW** logiciel, **HW** matériel, **T
 #### 6.3 Actionneurs
 - 4 pompes péristaltiques 12 V (environ 250 à 300 mA chacune), une par récipient, tuyau silicone alimentaire
 - Module 4 relais à optocoupleurs : marche / arrêt uniquement, **pas de PWM**. Le dosage se fait par la durée de marche (volume = débit × temps, calibration en ml/s)
-- LED d'état et écran OLED I²C
+- Ruban de 26 LED adressables (WS2812, 5 V, un fil de données) et écran OLED I²C
 
-LED d'état (proposition) : prête = vert fixe, préparation = orange clignotant, verre prêt = vert clignotant, erreur = rouge, nettoyage = bleu ou violet.
+Ruban de LED d'état (proposition) : prête = vert doux, préparation = barre orange qui se remplit avec l'avancement, verre prêt = flashs verts, erreur = rouge clignotant, nettoyage = train violet qui tourne.
 
 #### 6.4 Composants électroniques et câblage
 
@@ -128,14 +128,14 @@ LED d'état (proposition) : prête = vert fixe, préparation = orange clignotant
 | Diodes | 1N4007 en parallèle de chaque pompe (trait côté +12 V) |
 | Écran | OLED I²C |
 | Boutons | 4 boutons vers GND (résistance interne PULL_UP) |
-| LED | LED témoin + résistance 220 Ω |
+| Ruban de LED | 26 LED WS2812 (5 V), résistance 330 Ω sur le fil de données, condensateur 1000 µF |
 
 | GPIO | Usage |
 |---|---|
 | GP2 à GP5 | relais 1 à 4 (pompes des récipients 1 à 4) |
 | GP8 / GP9 | OLED : SDA / SCL |
 | GP10 à GP13 | boutons 1 à 4 |
-| GP15 | LED témoin |
+| GP15 | Ruban de LED (fil de données) |
 | GP23, GP24, GP25, GP29 | réservés à la puce Wi-Fi : **ne pas utiliser** |
 
 Points d'attention : contact câblé en COM + NO (pompe arrêtée si la Pico plante), module relais parfois actif à l'état bas (à tester), toutes les masses reliées ensemble.
