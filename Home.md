@@ -62,7 +62,7 @@ Lien du GitHub Project : https://github.com/users/Zdf667/projects/2
 **Epics**
 
 | Epic | Contenu |
-|---|---|---|
+|---|---|
 | E0 | Cadrage et documentation |
 | E1 | Configuration des ingrédients |
 | E2 | Catalogue et conseils |
