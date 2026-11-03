@@ -27,7 +27,6 @@ Bienvenue dans le wiki du projet **One Cocktail**, la machine à cocktails conne
 | C. Application | https://github.com/Zdf667/Projet-Integration/tree/main/pico (l'application tourne sur la Pico, elle n'est pas hébergée en ligne) |
 | D. Gestionnaire de sources | https://github.com/Zdf667/Projet-Integration |
 | E. Gestionnaire de tâches | https://github.com/users/Zdf667/projects/2 |
-| F. Gestionnaire de temps | **/** (heures estimées et réelles : champs du GitHub Project, ou fichier Excel) |
 
 ## 1. Le Client
 
