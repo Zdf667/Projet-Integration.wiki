@@ -415,7 +415,7 @@ Limite connue : un PIN court reste devinable par essais si quelqu'un lit `admin.
 ## 11. Hébergement / Déploiement
 
 - L'application tourne **sur la Pico 2 W** : `main.py` et les dossiers `app`, `web`, `data` à la racine de la Pico
-- Sans réseau enregistré (ou si aucun n'est joignable), la Pico crée le réseau **Cocktail-Machine** (mot de passe dans `config.py`, adresse 192.168.4.1)
+- Sans réseau enregistré (ou si aucun n'est joignable), la Pico crée le réseau **Cocktail-Machine** (mot de passe dans `config.py`, adresse http://cocktail.box/)
 - Déploiement : copie des fichiers sur la Pico avec Thonny (pas de déploiement automatique)
 - Code versionné sur GitHub
 
@@ -452,7 +452,7 @@ Limite connue : un PIN court reste devinable par essais si quelqu'un lit `admin.
 2. Envoyer `main.py` et les dossiers `app`, `web`, `data` à la racine de la Pico (Thonny > Affichage > Fichiers > Téléverser vers `/`)
 3. Câbler la machine selon le schéma en 6.4 et en 8
 4. Redémarrer la Pico : la console affiche l'adresse à ouvrir (`http://192.168.x.x/` ou `http://cocktail.local/`)
-5. Se connecter au Wi-Fi **Cocktail-Machine** puis ouvrir `http://192.168.4.1/` (les réseaux de la maison s'ajoutent ensuite depuis la page `/admin/wifi`)
+5. Se connecter au Wi-Fi **Cocktail-Machine** puis ouvrir `http://cocktail.box/` (les réseaux de la maison s'ajoutent ensuite depuis la page `/admin/wifi`)
 6. Changer le PIN par défaut dans le mode administrateur
 
 ## 17. Ressources
@@ -462,7 +462,7 @@ Limite connue : un PIN court reste devinable par essais si quelqu'un lit `admin.
 - [Thonny](https://thonny.org/)
 - [GitHub Actions](https://docs.github.com/actions)
 
-**Contenu généré avec une IA générative** (Claude, Anthropic) : une partie du code MicroPython (modules de la machine, pages web, tests sur PC, script `test_materiel.py`, serveur DNS, hash du PIN), des schémas (câblage, relais), du wiki, de la présentation de sprint et du rapport d'activités. Le détail par membre : **/**
+**Contenu généré avec une IA générative** (Claude, Anthropic) : Le wiki avant d'etre complété par nos soins, aide a la conception de code MicroPython (pages web, tests sur PC, script `test_materiel.py`, hash du PIN), les ébauches de schémas (câblage, relais) les PPT de présentation. Le détail par membre : **/**
 
 ## 18. Résumés personnels
 
