@@ -466,15 +466,7 @@ Limite connue : un PIN court reste devinable par essais si quelqu'un lit `admin.
 
 ## 18. Résumés personnels
 
-Questionnaire en ligne : **/**
-
-| Membre | Résumé |
-|---|---|
-| Thomas Charlier | **/** |
-| Daniel Gokalp | **/** |
-| Cyril Schweicher | **/** |
-| Sofiane Amqrane | **/** |
-| Nicolas Haulet | **/** |
+Questionnaire en ligne
 
 ## 19. US personnelles et vidéos
 
