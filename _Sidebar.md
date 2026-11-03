@@ -1,5 +1,6 @@
 **[Home](Home)**
 
+- [0. Infos de base](Home#0-infos-de-base-et-liens)
 - [1. Le Client](Home#1-le-client)
 - [2. Le Projet](Home#2-le-projet)
 - [3. Backlog](Home#3-backlog-et-gestionnaire-de-tâches)
@@ -18,6 +19,8 @@
 - [16. Manuel d'installation](Home#16-manuel-dinstallation)
 - [17. Ressources](Home#17-ressources)
 - [18. Résumés personnels](Home#18-résumés-personnels)
+- [19. US personnelles](Home#19-us-personnelles-et-vidéos)
+- [20. Vidéo et screenshots](Home#20-vidéo-et-screenshots-du-projet)
 
 
 **Sprints**
