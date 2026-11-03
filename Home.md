@@ -481,7 +481,7 @@ Questionnaire en ligne : **/**
 | Étudiant | US personnelle | Backlog | Vidéo |
 |---|---|---|---|
 | Thomas Charlier | `cocktail.local` : la machine a un nom d'adresse (DNS en point d'accès, mDNS en mode client) | [#112](https://github.com/Zdf667/Projet-Integration/issues/112) | **/** |
-| Daniel Gokalp | **/** | **/** | **/** |
+| Daniel Gokalp | **/** | [#48] (https://github.com/Zdf667/Projet-Integration/issues/48) | **/** |
 | Cyril Schweicher | **/** | **/** | **/** |
 | Sofiane Amqrane | **/** | **/** | **/** |
 | Nicolas Haulet | **/** | **/** | **/** |
