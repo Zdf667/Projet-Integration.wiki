@@ -473,7 +473,7 @@ Questionnaire en ligne
 | Étudiant | US personnelle | Backlog | Vidéo |
 |---|---|---|---|
 | Thomas Charlier | `cocktail.local` : la machine a un nom d'adresse (DNS en point d'accès, mDNS en mode client) | [#112](https://github.com/Zdf667/Projet-Integration/issues/112) | [Vidéo](https://www.youtube.com/watch?v=D78SGXW4Iw4) |
-| Daniel Gokalp | pilotage des 4 pompes cablés aux relais   | [#17](https://github.com/Zdf667/Projet-Integration/issues/17) | [vidéo] (https://youtu.be/o5_-DZsPoV0?is=8-Z08wslguEHnr_3) |
+| Daniel Gokalp | pilotage des 4 pompes cablés aux relais   | [#17](https://github.com/Zdf667/Projet-Integration/issues/17) | [vidéo](https://youtu.be/o5_-DZsPoV0?is=8-Z08wslguEHnr_3) |
 | Cyril Schweicher | La machine peut se connecter à un wifi local | [#81](https://github.com/Zdf667/Projet-Integration/issues/81) | [Vidéo](https://www.youtube.com/watch?v=zO74_STIf00) |
 | Sofiane Amqrane | **/** | **/** | **/** |
 | Nicolas Haulet | **/** | **/** | **/** |
