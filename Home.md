@@ -474,7 +474,7 @@ Questionnaire en ligne
 |---|---|---|---|
 | Thomas Charlier | `cocktail.local` : la machine a un nom d'adresse (DNS en point d'accès, mDNS en mode client) | [#112](https://github.com/Zdf667/Projet-Integration/issues/112) | [Vidéo](https://www.youtube.com/watch?v=D78SGXW4Iw4) |
 | Daniel Gokalp | **/** | [#48](https://github.com/Zdf667/Projet-Integration/issues/48) | **/** |
-| Cyril Schweicher | **/** | **/** | **/** |
+| Cyril Schweicher | La machine peut se connecter à un wifi local | [#81](https://github.com/Zdf667/Projet-Integration/issues/81) | **/** |
 | Sofiane Amqrane | **/** | **/** | **/** |
 | Nicolas Haulet | **/** | **/** | **/** |
 
