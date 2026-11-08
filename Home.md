@@ -43,6 +43,14 @@ Un seul appareil connecté à la fois en mode administrateur.
 
 **C. Réunions avec le client** : **/**
 
+### Nom du client
+
+**Sacha Peiffer**
+
+### Son besoin personnel
+
+Il souhaite pouvoir faire des cocktails sans avoir à se déplacer pour pouvoir continuer à discuter avec ses amis lors d'une soirée.
+ 
 | Date | Participants | Questions préparées | Notes |
 |---|---|---|---|
 | **/** | **/** | **/** | **/** |
