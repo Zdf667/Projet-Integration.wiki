@@ -43,17 +43,18 @@ Un seul appareil connecté à la fois en mode administrateur.
 
 **C. Réunions avec le client** : **/**
 
-### Nom du client
+**Nom du client**
 
-**Sacha Peiffer**
+Sacha Peiffer
 
-### Son besoin personnel
+**Besoin du client**
 
 Il souhaite pouvoir faire des cocktails sans avoir à se déplacer pour pouvoir continuer à discuter avec ses amis lors d'une soirée.
  
 | Date | Participants | Questions préparées | Notes |
 |---|---|---|---|
-| **/** | **/** | **/** | **/** |
+| **21/10** | Cyril Schweicher / Sofiane Amqrane / Sacha Peiffer | Comment voirais-tu l'esthétique de la machine ? / Quel usage ? / Des exigences particulières ? | Client satisfait de notre idée, il voudrait une interface 'fun' avec des couleurs (thème fête) et un accès à l'application facilité sans avoir à passer aux travers de plusieurs page |
+|**8/11**|Cyril Schweicher|La taille et l'esthétique de la boite te convient ? / Des exigences particulières ? / Que pense tu de l'interface web ?  | La boite convient au client (il souhaite toutefois qu'elle soi peinte) / L'interface web lui plait / Il souligne le fait qu'un écran sur la boite depuis lequel on pourrait choisir son cocktail est une idée intéressante / Il souhaite pouvoir la tester lui même d'ici la fin de notre prochain sprint. |
 
 ## 2. Le Projet
 
