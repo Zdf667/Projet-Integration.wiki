@@ -116,27 +116,27 @@ Backlog : GitHub Project https://github.com/users/Zdf667/projects/2 (les issues 
 | [US1.2](https://github.com/Zdf667/Projet-Integration/issues/12) | Changer un ingrédient | terminée | Thomas |
 | [US2.1](https://github.com/Zdf667/Projet-Integration/issues/13) | Recettes préenregistrées | terminée | Thomas |
 | [US2.2](https://github.com/Zdf667/Projet-Integration/issues/14) | Voir les cocktails réalisables | terminée | Nicolas, Thomas |
-| [US2.3](https://github.com/Zdf667/Projet-Integration/issues/15) | Voir la composition avant de lancer | en cours | Sofiane |
+| [US2.3](https://github.com/Zdf667/Projet-Integration/issues/15) | Voir la composition avant de lancer | terminée | Sofiane |
 | [US2.4](https://github.com/Zdf667/Projet-Integration/issues/16) | Recevoir un conseil de service | terminée | Daniel |
 | [US2.5](https://github.com/Zdf667/Projet-Integration/issues/88) | Mettre à jour recettes et ingrédients depuis le serveur | terminée | / |
-| [US3.1](https://github.com/Zdf667/Projet-Integration/issues/17) | Piloter les 4 pompes | en cours | Daniel |
+| [US3.1](https://github.com/Zdf667/Projet-Integration/issues/17) | Piloter les 4 pompes | terminée | Daniel |
 | [US3.2](https://github.com/Zdf667/Projet-Integration/issues/18) | Calibrer les pompes | terminée | Daniel, Nicolas |
-| [US3.3](https://github.com/Zdf667/Projet-Integration/issues/19) | Séquenceur de recette | en cours | Thomas |
+| [US3.3](https://github.com/Zdf667/Projet-Integration/issues/19) | Séquenceur de recette | terminée | Thomas |
 | [US3.4](https://github.com/Zdf667/Projet-Integration/issues/20) | Arrêt d'urgence | à faire | / |
-| [US3.5](https://github.com/Zdf667/Projet-Integration/issues/100) | Construire l'ébauche de la machine : châssis, boîtier, assemblage | à faire | Cyril |
-| [US4.1](https://github.com/Zdf667/Projet-Integration/issues/21) | Servir un cocktail depuis la page web (mode user) | en cours | Sofiane |
-| [US4.2](https://github.com/Zdf667/Projet-Integration/issues/22) | Suivre la préparation : page web et LED d'état | en cours | Nicolas |
-| [US4.3](https://github.com/Zdf667/Projet-Integration/issues/23) | Mode admin protégé | en cours | Thomas |
+| [US3.5](https://github.com/Zdf667/Projet-Integration/issues/100) | Construire l'ébauche de la machine : châssis, boîtier, assemblage | terminée (test complet US3.5F à finir) | Cyril |
+| [US4.1](https://github.com/Zdf667/Projet-Integration/issues/21) | Servir un cocktail depuis la page web (mode user) | terminée | Sofiane |
+| [US4.2](https://github.com/Zdf667/Projet-Integration/issues/22) | Suivre la préparation : page web et LED d'état | terminée | Nicolas |
+| [US4.3](https://github.com/Zdf667/Projet-Integration/issues/23) | Mode admin protégé | terminée | Thomas |
 | [US4.4](https://github.com/Zdf667/Projet-Integration/issues/24) | Messages d'erreur clairs | à faire | / |
 | [US4.5](https://github.com/Zdf667/Projet-Integration/issues/75) | Servir un cocktail depuis l'écran et les boutons | à faire | Sofiane |
 | [US4.6](https://github.com/Zdf667/Projet-Integration/issues/81) | Modes réseau : client Wi-Fi ou point d'accès | terminée | Cyril |
-| [US5.1](https://github.com/Zdf667/Projet-Integration/issues/25) | Nettoyage guidé (mode admin) | en cours | Nicolas |
+| [US5.1](https://github.com/Zdf667/Projet-Integration/issues/25) | Nettoyage guidé (mode admin) | terminée | Nicolas |
 | [US5.2](https://github.com/Zdf667/Projet-Integration/issues/26) | Protéger l'électronique des fuites | à faire | / |
 | [US5.3](https://github.com/Zdf667/Projet-Integration/issues/27) | Matériaux alimentaires | terminée | / |
 | [US6.1](https://github.com/Zdf667/Projet-Integration/issues/28) | Alerte récipient presque vide | à faire | / |
 | [US6.2](https://github.com/Zdf667/Projet-Integration/issues/29) | Détecter la présence du verre | à faire | / |
 | [US6.3](https://github.com/Zdf667/Projet-Integration/issues/94) | Bonus : mise à jour des recettes depuis le serveur | à faire | / |
-| [#112](https://github.com/Zdf667/Projet-Integration/issues/112) | US personnelle (Thomas) : adresse `cocktail.local` | en cours | Thomas |
+| [#112](https://github.com/Zdf667/Projet-Integration/issues/112) | US personnelle (Thomas) : adresse `cocktail.local` | terminée | Thomas |
 
 Les statuts sont ceux du jour de la rédaction : le Project fait foi.
 Pour chaque US : valeur pour le client, critères d'acceptation (scénarios), maquettes, analyse technique, sous-tâches et estimation sont dans l'issue et dans le Project. **/** (valeur pour le client à renseigner dans le Project)
@@ -161,9 +161,9 @@ Outils : Thonny (envoi du code sur la Pico), GitHub (dépôt, Project, wiki, Act
 
 ## 5. Sprint Planning
 
-- Sprint 1 : cadrage, commande du matériel, schémas, banc de test. Dates : voir [Sprint 1](Sprint-1)
+- Sprint 1 : cadrage, commande du matériel, schémas, banc de test. Dates : du 28 septembre au 5 octobre 2026. Voir [Sprint 1](Sprint-1)
 - Sprint 2 : du 6 au 15 octobre 2026 : 9 US, 22,5 points (63 h estimées), toutes terminées. Voir [Sprint 2](Sprint-2)
-- Sprint 3 : pompes, séquenceur, page de service, suivi et LED, mode admin, nettoyage, réseau. Dates : **/**. Voir [Sprint 3](Sprint-3)
+- Sprint 3 : du 20 octobre au 9 novembre 2026 : 10 US, 54 points (101 h estimées), plus l'US personnelle #112 (8 points), soit 62 points. Pompes, séquenceur, page de service, suivi et LED, mode admin, nettoyage, réseau, ébauche de la machine. Toutes terminées (test complet de la machine à finir). Voir [Sprint 3](Sprint-3)
 - Sprint 4 : **/**. Voir [Sprint 4](Sprint-4)
 - Sprint 5 : **/**. Voir [Sprint 5](Sprint-5)
 - Démo : tests de bout en bout, bonus, préparation de la présentation
@@ -365,7 +365,6 @@ Projet-Integration/
 - `test_materiel.py` : menu pour tester chaque pompe, la LED, etc. une par une
 - Test à l'eau avant les vrais ingrédients
 - Calibration des pompes (ci-dessous)
-- Appareils pour `cocktail.local` : **/** (tableau iPhone, Android, Windows, Mac)
 
 **E. Bilan** : **/** (quels tests, quand, comment, avis de l'équipe)
 
