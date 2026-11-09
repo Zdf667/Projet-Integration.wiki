@@ -42,7 +42,7 @@ Date, heure, personnes présentes, durée :
 
 Date : samedi 7 novembre 2026, de 14 h à 16 h (2 h). Présents : toute l'équipe et le client.
 
-- Déroulement de la démo : **/**
+- Déroulement de la démo : Démonstration et dégustation d'un moocktail (évidement 😉)
 - Avis du client : le client est content du résultat.
 
 Ce qui a été réalisé et peut être montré :
