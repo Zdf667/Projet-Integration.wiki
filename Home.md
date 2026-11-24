@@ -492,3 +492,7 @@ Pour chaque US : démo, description dans le backlog, tâches, commits, explicati
 
 - Vidéo commune de 2 à 3 minutes (Teams) : **/**
 - Screenshots et photos (5 à 15) : **/**
+
+
+
+Lien vers le site de vente : [ici](https://zdf667.github.io/Projet-Integration/)
