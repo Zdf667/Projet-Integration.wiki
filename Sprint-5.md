@@ -1,31 +1,47 @@
 # Sprint 5
 
+Dates : du 24 novembre 2026 au 8 décembre 2026
+
 ## A. Sprint Planning Meeting
 
-*Étudiant responsable :* **/**
+*Étudiant responsable :* Sofiane Amqrane
 
-- Liste des US choisies : **/**
-- Total de points : **/**
-- Aspects intéressants du déroulement : **/**
-- Points de désaccord : **/**
+Date : mardi 24 novembre 2026. Présents : toute l'équipe.
+
+- Liste des US choisies (prévision d'après le Project, à confirmer au planning) :
+
+| US | Titre | Points | Heures estimées (US / tâches) | Responsable |
+|---|---|---|---|---|
+| [US3.4](https://github.com/Zdf667/Projet-Integration/issues/20) | Arrêt d'urgence | 3 | 7 / 7 | Nicolas |
+| [US5.2](https://github.com/Zdf667/Projet-Integration/issues/26) | Protéger l'électronique des fuites | 2 | 8 / 6 | toute l'équipe |
+| [US6.1](https://github.com/Zdf667/Projet-Integration/issues/28) | Alerte récipient presque vide | 5 | 5 / 4 | Thomas |
+| [US3.7](https://github.com/Zdf667/Projet-Integration/issues/111) | Finir la machine proprement | 8 | – / 14 | toute l'équipe |
+
+- Total prévu : 18 points.
+- Aspects intéressants du déroulement : dernier sprint : sécurité, finition de la machine et préparation de la présentation.
+- Points de désaccord : aucun désaccord important.
 
 ## B. Daily Scrum Meeting
 
-*Étudiant responsable :* **/**
+*Étudiant responsable :* NA
 
-- Communication pendant le sprint (quand, qui, quels outils) : **/**
-- Daily Scrum organisés ? Alternatives et moments de rencontre : **/**
+- Communication pendant le sprint (quand, qui, quels outils) : Discord, GitHub Project et wiki.
+- Daily Scrum organisés ? Pas de daily scrum quotidien : un point rapide à chaque rencontre en cours.
 
 ## C. Sprint Review
 
-*Étudiant responsable :* **/**
+*Étudiant responsable :* Thomas Charlier
 
-- Déroulement de la démo, commentaires et avis du client : **/**
+Date prévue : mardi 8 décembre 2026.
+
+- Déroulement de la démo, commentaires et avis du client : **/** (après la démo)
 - Impact sur la suite du projet : **/**
 
 ## D. Sprint Rétrospective
 
-*Étudiant responsable :* **/**
+*Étudiant responsable :* Daniel Gokalp
+
+Date prévue : mardi 8 décembre 2026.
 
 - Déroulement du sprint : **/**
 - Vélocité prévue, atteinte ou non, et pourquoi : **/**

@@ -30,7 +30,7 @@ Bienvenue dans le wiki du projet **One Cocktail**, la machine à cocktails conne
 
 ## 1. Le Client
 
-**A. Description du client** : **/** (qui, besoin exprimé)
+**A. Description du client** : Sacha Peiffer. Il reçoit souvent et veut préparer des cocktails sans quitter ses invités : une machine qui sert les cocktails choisis sur un téléphone, pour continuer à discuter pendant la soirée.
 
 **B. Description des utilisateurs cibles**
 
@@ -58,7 +58,7 @@ Il souhaite pouvoir faire des cocktails sans avoir à se déplacer pour pouvoir 
 
 ## 2. Le Projet
 
-**A. Description.** Machine qui prépare des cocktails à partir de 4 liquides placés dans 4 récipients. Une page web, accessible en Wi-Fi depuis un téléphone, permet d'enregistrer les ingrédients, de choisir un cocktail réalisable, de le lancer et de suivre la préparation. Un ruban de LED indique l'état de la machine. Le dosage se fait par la durée de marche des pompes. À terme, un écran OLED et des boutons sont prévus sur la machine.
+**A. Description.** Machine qui prépare des cocktails à partir de 4 liquides placés dans 4 récipients. Une page web, accessible en Wi-Fi depuis un téléphone, permet d'enregistrer les ingrédients, de choisir un cocktail réalisable, de le lancer et de suivre la préparation. Un ruban de LED indique l'état de la machine. Le dosage se fait par la durée de marche des pompes. Un écran ST7789 et 6 boutons permettent aussi de choisir et lancer un cocktail directement sur la machine.
 
 **Objectifs**
 - dosage fiable (écart visé de ±5 %)
@@ -69,12 +69,13 @@ Il souhaite pouvoir faire des cocktails sans avoir à se déplacer pour pouvoir 
 
 **Périmètre**
 - Inclus : 4 récipients, 4 pompes, une sortie vers le verre, page web (modes user et admin), recettes préenregistrées, ruban de LED d'état, nettoyage guidé, conseil de service, Wi-Fi client ou point d'accès
-- Bonus : alerte « presque vide », détection du verre, mise à jour des recettes depuis un serveur
-- Exclus : édition des recettes par l'utilisateur, choix de la taille du verre, connexion de plusieurs appareils, statistiques, historique, mode aléatoire
+- Aussi réalisés : recettes non réalisables affichées avec l'ingrédient manquant, filtre par ingrédient, service en parallèle, messages d'erreur clairs, écran et boutons, statistiques de service (nombre de cocktails servis, sans donnée personnelle), détection du verre, mise à jour des recettes depuis un serveur
+- Bonus restant : alerte « presque vide » (US6.1)
+- Exclus : édition des recettes par l'utilisateur, choix de la taille du verre, connexion de plusieurs appareils, mode aléatoire
 
 **A (suite). Maquettes et schémas** : voir la section 8.
 
-**B. Valeur ajoutée par rapport aux solutions existantes** : **/**
+**B. Valeur ajoutée par rapport aux solutions existantes** : une machine peu chère, pilotée depuis n'importe quel téléphone sans application, avec des recettes modifiables, un dosage calibré et un point d'accès Wi-Fi intégré.
 
 **C. Contraintes**
 - Techniques : Pico 2 W (3,3 V sur les GPIO), pompes 12 V, pas de PWM avec les relais (dosage par durée), page web légère sans accès Internet, mémoire limitée
@@ -119,26 +120,31 @@ Backlog : GitHub Project https://github.com/users/Zdf667/projects/2 (les issues 
 | [US2.3](https://github.com/Zdf667/Projet-Integration/issues/15) | Voir la composition avant de lancer | terminée | Sofiane |
 | [US2.4](https://github.com/Zdf667/Projet-Integration/issues/16) | Recevoir un conseil de service | terminée | Daniel |
 | [US2.5](https://github.com/Zdf667/Projet-Integration/issues/88) | Mettre à jour recettes et ingrédients depuis le serveur | terminée | / |
+| [US2.6](https://github.com/Zdf667/Projet-Integration/issues/109) | Voir toutes les recettes, réalisables ou non | terminée | Daniel |
+| [US2.7](https://github.com/Zdf667/Projet-Integration/issues/110) | Filtrer les recettes par ingrédient | terminée | Nicolas |
 | [US3.1](https://github.com/Zdf667/Projet-Integration/issues/17) | Piloter les 4 pompes | terminée | Daniel |
 | [US3.2](https://github.com/Zdf667/Projet-Integration/issues/18) | Calibrer les pompes | terminée | Daniel, Nicolas |
 | [US3.3](https://github.com/Zdf667/Projet-Integration/issues/19) | Séquenceur de recette | terminée | Thomas |
-| [US3.4](https://github.com/Zdf667/Projet-Integration/issues/20) | Arrêt d'urgence | à faire | / |
-| [US3.5](https://github.com/Zdf667/Projet-Integration/issues/100) | Construire l'ébauche de la machine : châssis, boîtier, assemblage | terminée (test complet US3.5F à finir) | Cyril |
+| [US3.4](https://github.com/Zdf667/Projet-Integration/issues/20) | Arrêt d'urgence | à faire (Sprint 5) | Nicolas |
+| [US3.5](https://github.com/Zdf667/Projet-Integration/issues/100) | Construire l'ébauche de la machine : châssis, boîtier, assemblage | terminée | Cyril |
+| [US3.6](https://github.com/Zdf667/Projet-Integration/issues/119) | Servir plus vite : pompes en parallèle | terminée | Thomas |
+| [US3.7](https://github.com/Zdf667/Projet-Integration/issues/111) | Finir la machine proprement | à faire (Sprint 5) | toute l'équipe |
 | [US4.1](https://github.com/Zdf667/Projet-Integration/issues/21) | Servir un cocktail depuis la page web (mode user) | terminée | Sofiane |
 | [US4.2](https://github.com/Zdf667/Projet-Integration/issues/22) | Suivre la préparation : page web et LED d'état | terminée | Nicolas |
 | [US4.3](https://github.com/Zdf667/Projet-Integration/issues/23) | Mode admin protégé | terminée | Thomas |
-| [US4.4](https://github.com/Zdf667/Projet-Integration/issues/24) | Messages d'erreur clairs | à faire | / |
-| [US4.5](https://github.com/Zdf667/Projet-Integration/issues/75) | Servir un cocktail depuis l'écran et les boutons | à faire | Sofiane |
+| [US4.4](https://github.com/Zdf667/Projet-Integration/issues/24) | Messages d'erreur clairs | terminée | Daniel |
+| [US4.5](https://github.com/Zdf667/Projet-Integration/issues/75) | Servir un cocktail depuis l'écran et les boutons | terminée dans le Project (5 tâches encore « In Progress ») | Sofiane |
 | [US4.6](https://github.com/Zdf667/Projet-Integration/issues/81) | Modes réseau : client Wi-Fi ou point d'accès | terminée | Cyril |
 | [US5.1](https://github.com/Zdf667/Projet-Integration/issues/25) | Nettoyage guidé (mode admin) | terminée | Nicolas |
-| [US5.2](https://github.com/Zdf667/Projet-Integration/issues/26) | Protéger l'électronique des fuites | à faire | / |
+| [US5.2](https://github.com/Zdf667/Projet-Integration/issues/26) | Protéger l'électronique des fuites | à faire (Sprint 5) | toute l'équipe |
 | [US5.3](https://github.com/Zdf667/Projet-Integration/issues/27) | Matériaux alimentaires | terminée | / |
-| [US6.1](https://github.com/Zdf667/Projet-Integration/issues/28) | Alerte récipient presque vide | à faire | / |
-| [US6.2](https://github.com/Zdf667/Projet-Integration/issues/29) | Détecter la présence du verre | à faire | / |
-| [US6.3](https://github.com/Zdf667/Projet-Integration/issues/94) | Bonus : mise à jour des recettes depuis le serveur | à faire | / |
+| [US6.1](https://github.com/Zdf667/Projet-Integration/issues/28) | Alerte récipient presque vide | à faire (Sprint 5) | Thomas |
+| [US6.2](https://github.com/Zdf667/Projet-Integration/issues/29) | Détecter la présence du verre | terminée | Nicolas |
+| [US6.3](https://github.com/Zdf667/Projet-Integration/issues/94) | Bonus : mise à jour des recettes depuis le serveur | terminée | Cyril |
+| [US6.4](https://github.com/Zdf667/Projet-Integration/issues/108) | Statistiques de service (historique) | terminée | Daniel |
 | [#112](https://github.com/Zdf667/Projet-Integration/issues/112) | US personnelle (Thomas) : adresse `cocktail.local` | terminée | Thomas |
 
-Les statuts sont ceux du jour de la rédaction : le Project fait foi.
+Les statuts sont ceux du 7 décembre 2026 : le Project fait foi. Le Project contient 130 éléments (US et tâches).
 Pour chaque US : valeur pour le client, critères d'acceptation (scénarios), maquettes, analyse technique, sous-tâches et estimation sont dans l'issue et dans le Project. **/** (valeur pour le client à renseigner dans le Project)
 
 ## 4. Intégrations
@@ -155,7 +161,7 @@ Aspects « intégration » du projet : le logiciel (web, serveur, logique) pilot
 | Tests et automatisation (tests PC, GitHub Actions) | qualité logicielle, DevOps |
 | Hydraulique et mécanique (tuyaux, châssis, boîtier) | conception, assemblage |
 
-**/** (à valider par l'équipe avec les intitulés exacts des cours)
+Cours mobilisés : administration, développement, déontologie et RSE, électronique, électricité, réseau.
 
 Outils : Thonny (envoi du code sur la Pico), GitHub (dépôt, Project, wiki, Actions), GitHub Desktop.
 
@@ -164,8 +170,8 @@ Outils : Thonny (envoi du code sur la Pico), GitHub (dépôt, Project, wiki, Act
 - Sprint 1 : cadrage, commande du matériel, schémas, banc de test. Dates : du 28 septembre au 5 octobre 2026. Voir [Sprint 1](Sprint-1)
 - Sprint 2 : du 6 au 15 octobre 2026 : 9 US, 22,5 points (63 h estimées), toutes terminées. Voir [Sprint 2](Sprint-2)
 - Sprint 3 : du 20 octobre au 9 novembre 2026 : 10 US, 54 points (101 h estimées), plus l'US personnelle #112 (8 points), soit 62 points. Pompes, séquenceur, page de service, suivi et LED, mode admin, nettoyage, réseau, ébauche de la machine. Toutes terminées (test complet de la machine à finir). Voir [Sprint 3](Sprint-3)
-- Sprint 4 : **/**. Voir [Sprint 4](Sprint-4)
-- Sprint 5 : **/**. Voir [Sprint 5](Sprint-5)
+- Sprint 4 : du 10 au 24 novembre 2026. 8 US, 36 points : écran et boutons, messages d'erreur, détection du verre, mise à jour depuis le serveur, statistiques, service en parallèle, recettes non réalisables, filtre par ingrédient. Voir [Sprint 4](Sprint-4)
+- Sprint 5 : du 24 novembre au 8 décembre 2026. Prévu dans le Project : arrêt d'urgence, protection contre les fuites, alerte « presque vide », finition de la machine (18 points). Voir [Sprint 5](Sprint-5)
 - Démo : tests de bout en bout, bonus, préparation de la présentation
 
 ## 6. Technologies
@@ -183,7 +189,7 @@ Outils : Thonny (envoi du code sur la Pico), GitHub (dépôt, Project, wiki, Act
 | HTML / CSS | pages utilisateur et administrateur |
 | JSON | `recettes.json`, `config.json` (récipients), `wifi.json` (Wi-Fi), `admin.json` (PIN) |
 
-**Alternatives envisageables** (sources et valeurs à compléter : **/**)
+**Alternatives envisageables** (comparaison qualitative, sources dans la dernière ligne)
 
 | Critère | Pico 2 W | ESP32 | Arduino Uno | Raspberry Pi (Linux) |
 |---|---|---|---|---|
@@ -191,21 +197,21 @@ Outils : Thonny (envoi du code sur la Pico), GitHub (dépôt, Project, wiki, Act
 | MicroPython | oui | oui | non | Python complet |
 | Prix | faible | faible | faible | plus élevé |
 | Complexité | faible | moyenne | faible | plus élevée |
-| Source | [docs Raspberry Pi](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html) | **/** | **/** | **/** |
+| Source | [docs Raspberry Pi](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html) | [datasheet Espressif](https://www.espressif.com/en/products/socs/esp32) | [docs Arduino](https://docs.arduino.cc/hardware/uno-rev3/) | [docs Raspberry Pi](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) |
 
 #### 6.2 Capteurs
-- Aucun capteur pour l'instant
-- Bonus : cellule de charge avec module HX711 pour détecter le verre
+- Cellule de charge et module HX711 (convertisseur 24 bits, DT sur GP6, SCK sur GP7, alimenté en 3,3 V) pour détecter le verre (US6.2) : le poids est lu toutes les 0,3 s, un verre est présent à partir de 20 g, la préparation ne démarre pas sans verre. Tare et facteur de calibration sont enregistrés dans `data/verre.json` et se règlent dans la page `/admin/verre`.
+- Pesée des bouteilles envisagée pour l'alerte « presque vide » (US6.1, sprint 5) : 6 modules HX711 sont déjà achetés.
 - Boutons poussoirs : voir 6.4
 
 #### 6.3 Actionneurs
 - 4 pompes péristaltiques 12 V (environ 250 à 300 mA chacune), une par récipient, tuyau silicone alimentaire
 - Module 4 relais à optocoupleurs : marche / arrêt uniquement, **pas de PWM**. Le dosage se fait par la durée de marche (volume = débit × temps, calibration en ml/s). Les relais de notre module sont **actifs à l'état bas**.
-- Ruban de 26 LED adressables (WS2812, 5 V, un fil de données) et écran OLED I²C (plus tard)
+- Ruban de 18 LED adressables (WS2812, 5 V, un fil de données) et écran couleur ST7789 (SPI)
 
 Ruban de LED d'état : prête = vert doux, préparation = barre orange qui se remplit avec l'avancement, verre prêt = flashs verts, erreur = rouge clignotant, nettoyage = train violet qui tourne.
 
-**Alternatives** : MOSFET avec PWM (réglage de vitesse, abandonné pour la simplicité et la sécurité), pompes à engrenages, électrovannes. **/** (comparatif et sources)
+**Alternatives** : MOSFET avec PWM (réglage de vitesse, abandonné pour la simplicité et la sécurité), pompes à engrenages, électrovannes. Comparatif détaillé non réalisé : choix fait pour la simplicité (relais) et la sécurité.
 
 #### 6.4 Composants électroniques et câblage
 
@@ -217,17 +223,25 @@ Ruban de LED d'état : prête = vert doux, préparation = barre orange qui se re
 | Convertisseur | 12 V → 5 V (2 A mini), alimente la Pico (VSYS), les relais et le ruban |
 | Module relais | 4 relais 5 V à optocoupleurs, commandables en 3,3 V |
 | Diodes | 1N4007 en parallèle de chaque pompe (trait côté +12 V) |
-| Écran | OLED I²C (plus tard) |
-| Boutons | 4 boutons vers GND (résistance interne PULL_UP) (plus tard) |
-| Ruban de LED | 26 LED WS2812 (5 V), résistance 330 Ω sur le fil de données, condensateur 1000 µF recommandé |
+| Écran | ST7789 en SPI (SPI0) |
+| Boutons | 6 boutons poussoirs vers GND (résistance interne PULL_UP) : haut, bas, ok, retour, info, stop |
+| Capteur de verre | cellule de charge et module HX711 (alimenté en 3,3 V) |
+| Ruban de LED | 18 LED WS2812 (5 V), résistance 330 Ω sur le fil de données, condensateur 1000 µF recommandé |
 
 | GPIO | Usage |
 |---|---|
-| GP2 à GP5 | relais 1 à 4 (pompes des récipients 1 à 4) |
-| GP8 / GP9 | OLED : SDA / SCL |
-| GP10 à GP13 | boutons 1 à 4 |
+| GP2, GP3, GP4, GP5 | boutons bas, ok, retour, info |
+| GP6 / GP7 | HX711 : DT / SCK |
+| GP9 | bouton haut |
+| GP10 à GP13 | relais 1 à 4 (pompes des récipients 1 à 4) |
+| GP14 | bouton stop |
 | GP15 | ruban de LED (fil de données) |
+| GP16 à GP21 | écran ST7789 : DC, CS, SCK, MOSI, RST, BL |
 | GP23, GP24, GP25, GP29 | réservés à la puce Wi-Fi : **ne pas utiliser** |
+
+Aucune broche n'est utilisée deux fois (vérifié dans le code ; `boutons.py` refuse une broche déjà prise par les relais, le ruban ou le HX711). Broches libres : GP0, GP1, GP8, GP22, GP26 à GP28.
+
+Schéma avec le brochage réel de la Pico : voir la section 8.
 
 Points d'attention : contact câblé en COM + NO (pompe arrêtée si la Pico plante), relais actifs à l'état bas, toutes les masses reliées ensemble, jamais de 12 V ni de 5 V sur un GPIO.
 
@@ -236,20 +250,20 @@ Points d'attention : contact câblé en COM + NO (pompe arrêtée si la Pico pla
 **A. Bonnes pratiques et outils**
 - Méthode Agile en sprints, tableau Kanban dans le GitHub Project
 - Epics, user stories découpées en tâches (SW, HW, TEST, DOC), critères d'acceptation pour chaque US
-- Outils de communication : **/**
-- Consignes de sécurité et gestion du matériel : voir la section 10 ; **/** (qui garde le matériel)
-- Rôles dans l'équipe (Scrum master, Product Owner, …) : **/**
+- Outils de communication : Discord et git (GitHub)
+- Consignes de sécurité et gestion du matériel : voir la section 10 
+- Rôles dans l'équipe (Scrum master, Product Owner, …) : Discord et git ; le responsable de chaque réunion tourne à chaque sprint (voir les pages de sprint).
 
 **B. Organisation du code**
 - Un module par fonction, regroupés par user story : `pompes`, `sequenceur`, `led`, `reseau`, `admin`, etc. Les pages web (`pages_*.py`) et les routes (`routes_*.py`) sont séparées par fonctionnalité, et `serveur.py` les assemble.
 - Un seul fichier de réglages : `config.py` (broches, débits, délais, noms)
-- Linter : **/** (aucun pour l'instant)
+- Linter : aucun pour l'instant ; le code est relu par les autres membres et vérifié par les tests.
 
 **C. Utilisation de git**
 - Dépôt unique `Zdf667/Projet-Integration` ; chaque membre pousse les fichiers de ses user stories ; les messages de commit citent l'US ou l'issue (`#112 …`)
-- Branches et pull requests : **/**
+- Branches et pull requests : push direct sur `main`, chacun sur ses propres fichiers ; pas de pull request pour l'instant.
 
-**D. Échanges dans le groupe** : rythme des réunions et des discussions : **/**
+**D. Échanges dans le groupe** : une réunion par sprint en cours, un point rapide à chaque rencontre, le reste sur Discord.
 
 ## 8. Architecture et schémas
 
@@ -263,7 +277,11 @@ Points d'attention : contact câblé en COM + NO (pompe arrêtée si la Pico pla
 
 ![Schéma hydraulique](images/schema_hydraulique.png)
 
-**Schéma de câblage** (relais, pompes, ruban LED, Pico 2 W) : [version PDF](images/schema_cablage.pdf)
+**Schéma de câblage actuel** (brochage réel de la Pico 2 W : relais, pompes, ruban LED, écran, boutons, capteur de verre) :
+
+![Schéma de câblage actuel](images/schema_cablage_actuel.svg)
+
+**Ancien schéma de câblage** (relais, pompes, ruban LED, sprint 3) : [version PDF](images/schema_cablage.pdf)
 
 ![Schéma de câblage](images/schema_cablage.png)
 
@@ -287,6 +305,10 @@ Points d'attention : contact câblé en COM + NO (pompe arrêtée si la Pico pla
 | `sequenceur` | une préparation à la fois, arrêt des pompes garanti en fin ou en erreur |
 | `nettoyage`, `conseil` | rinçage des 4 lignes, conseil de service |
 | `led`, `horloge` | effets du ruban LED, temps |
+| `erreurs` | catalogue des messages d'erreur (US4.4) |
+| `historique` | nombre de cocktails servis (US6.4) |
+| `verre` | lecture du HX711, tare, calibration, présence du verre (US6.2) |
+| `st7789`, `boutons`, `interface_machine` | écran, 6 boutons et menu de la machine (US4.5) |
 | `admin` | PIN, session, blocage |
 | `reseau`, `dns` | Wi-Fi multi-réseaux, point d'accès, noms d'adresse |
 | `serveur`, `http_outils`, `pages*`, `routes*` | serveur HTTP et pages |
@@ -297,18 +319,20 @@ Points d'attention : contact câblé en COM + NO (pompe arrêtée si la Pico pla
 
 | Adresse | Mode | Contenu |
 |---|---|---|
-| `/` | user | récipients et cocktails réalisables |
+| `/` (`/?ingredient=…`) | user | récipients, cocktails réalisables et non réalisables, filtre par ingrédient |
 | `/cocktail`, `/servir` | user | composition et lancement d'une préparation |
 | `/suivi`, `/status`, `/arreter`, `/acquitter` | user | avancement, état en JSON, arrêt, verre pris |
 | `/connexion`, `/deconnexion` | public | entrée et sortie du mode admin |
 | `/admin`, `/ingredients`, `/admin/pin` | admin | ingrédients des récipients, changement de PIN |
 | `/admin/nettoyage` | admin | nettoyage guidé |
 | `/admin/wifi`, `/admin/wifi/oublier` | admin | scan, ajout et oubli de réseaux Wi-Fi |
+| `/admin/stats`, `/admin/stats/reset` | admin | statistiques de service et remise à zéro |
+| `/admin/verre`, `/admin/verre/tare`, `/admin/verre/calibrer` | admin | capteur de verre : poids mesuré, tare, calibration |
 | `/api/ingredients`, `/api/recettes` | user | données JSON |
 
 **C. Base de données** : pas de base SQL. Les données sont des fichiers JSON dans `data/`, écrits de façon sûre (fichier temporaire puis renommage).
 
-**D. API** : API HTTP interne, en JSON : `/api/ingredients`, `/api/recettes` et `/status`. Pas de documentation externe : **/**
+**D. API** : API HTTP interne, en JSON : `/api/ingredients`, `/api/recettes` et `/status`. Pas de documentation externe : les routes sont décrites dans la section 8.
 
 **E. Fonctionnements intéressants**
 - Dosage par durée : `durée = volume ÷ débit` de la pompe (débits mesurés), avec une durée maximale de sécurité
@@ -324,6 +348,8 @@ Points d'attention : contact câblé en COM + NO (pompe arrêtée si la Pico pla
 | `data/config.json` | ingrédient de chaque récipient | la machine |
 | `data/admin.json` | sel et empreinte du PIN | la machine |
 | `data/wifi.json` | réseaux Wi-Fi et mots de passe | la machine (**dans le `.gitignore`**) |
+| `data/historique.json` | nombre de cocktails servis | la machine |
+| `data/verre.json` | tare et facteur de calibration du capteur de verre | la machine |
 
 **Format de `recettes.json`**
 
@@ -333,6 +359,12 @@ Points d'attention : contact câblé en COM + NO (pompe arrêtée si la Pico pla
   "recettes": [ { "nom": "Screwdriver",
                   "ingredients": [ {"ingredient": "Vodka", "ml": 50}, {"ingredient": "Jus d'orange", "ml": 150} ],
                   "conseil": ["Glaçons", "Tranche d'orange"] } ] }
+```
+
+**Format de `historique.json`** : seulement des compteurs, aucune date ni donnée personnelle ; les proportions et la consommation en ml sont recalculées à l'affichage à partir des recettes.
+
+```json
+{ "version": 1, "services": 12, "cocktails": { "Screwdriver": 7, "Cuba libre": 5 } }
 ```
 
 **Arborescence**
@@ -351,22 +383,23 @@ Projet-Integration/
 └── README.md
 ```
 
-**G. Autres documents utiles** : **/**
+**G. Autres documents utiles** : README du dépôt, schémas de câblage (`images/`), procédure de calibration (section 9) et pages de sprint du wiki.
 
 ## 9. Testing
 
-**A. Tests unitaires** : `python3 tests/test_sur_pc.py` (dans `pico/`) : 94 vérifications sur PC avec faux matériel : pompes et durées, séquenceur, administration (PIN, blocage), réseaux Wi-Fi, LED, DNS, conseils, pages. Code coverage : **/**
+**A. Tests unitaires** : `python3 tests/test_sur_pc.py` (dans `pico/`) : 151 vérifications sur PC avec faux matériel : pompes et durées, séquenceur (dont service en parallèle), administration (PIN, blocage), réseaux Wi-Fi, LED, DNS, conseils, pages, recettes non réalisables et filtre, messages d'erreur, détection du verre, statistiques. Code coverage : non mesuré (aucun outil de couverture dans GitHub Actions).
 
 **B. Tests d'intégration** : le même script lance le serveur web de la machine avec de faux relais et teste les routes de bout en bout (connexion, lancement d'une préparation, arrêt, nettoyage).
 
-**C. Tests end-to-end** : sur la vraie Pico depuis un téléphone (connexion, choix d'un cocktail, préparation à l'eau). **/** (date et résultats)
+**C. Tests end-to-end** : sur la vraie Pico depuis un téléphone (connexion, choix d'un cocktail, préparation à l'eau). Réalisés à chaque démo de sprint ; résultats : fonctionnement correct, défauts corrigés au sprint suivant. GitHub Actions ne lance que les tests sur PC.
 
 **D. Tests physiques**
 - `test_materiel.py` : menu pour tester chaque pompe, la LED, etc. une par une
 - Test à l'eau avant les vrais ingrédients
+- Capteur de verre : script de test du HX711 seul (valeur brute, tare, calibration avec un poids connu), puis réglage dans `/admin/verre`
 - Calibration des pompes (ci-dessous)
 
-**E. Bilan** : **/** (quels tests, quand, comment, avis de l'équipe)
+**E. Bilan** : tests sur PC à chaque push via GitHub Actions : les dernières exécutions sont toutes réussies. Tests physiques à chaque sprint. L'équipe les juge suffisants ; reste à mesurer la couverture.
 
 Les tests sur PC se lancent aussi automatiquement à chaque push (voir la section 12).
 
@@ -392,7 +425,7 @@ Pour vérifier et calibrer le débit de chaque pompe, la méthode empirique suiv
 
 ## 10. Sécurité
 
-Document de sécurité à joindre au wiki : **/** (analyse, résultats d'outils d'analyse, diagramme de flux de données)
+Analyse : la machine n'est accessible que sur le réseau local ou son propre point d'accès ; les actions d'administration demandent un PIN (haché, blocage après plusieurs essais) ; aucune donnée personnelle ; pas d'outil d'analyse automatique utilisé. Flux : téléphone → Wi-Fi → serveur de la Pico → relais.
 
 **Mesures en place**
 - Mode administrateur protégé par un code PIN de 4 à 8 chiffres : sel aléatoire et empreinte SHA-256 (jamais en clair), PIN par défaut à changer
@@ -400,9 +433,10 @@ Document de sécurité à joindre au wiki : **/** (analyse, résultats d'outils 
 - 5 erreurs de PIN : blocage de 30 secondes
 - `wifi.json` contient des mots de passe en clair sur la Pico : il est dans le `.gitignore`
 - Pompes toujours arrêtées en fin de préparation ou en erreur, durée maximale de pompage
+- Pas de préparation sans verre détecté (si la détection est active) ; erreurs affichées avec un message clair
 - Pas de 12 V ni de 5 V sur un GPIO de la Pico
 - Fusible sur l'alimentation, diode de roue libre sur chaque pompe
-- Arrêt d'urgence matériel : **/** (US3.4, prévu plus tard)
+- Arrêt d'urgence matériel : prévu (US3.4, sprint 5) ; en attendant, bouton STOP et arrêt depuis la page web
 - Hygiène : silicone alimentaire, nettoyage régulier, boîtier étanche et bac de rétention
 
 **Risques**
@@ -430,25 +464,26 @@ Limite connue : un PIN court reste devinable par essais si quelqu'un lit `admin.
 ## 12. Devops CI CD Outils
 
 - GitHub (dépôt, Project, wiki), GitHub Desktop, Thonny pour envoyer le code sur la Pico
-- **Pipeline** : GitHub Actions, workflow « Tests » (`.github/workflows/tests.yml`) : à chaque push ou pull request touchant `pico/`, il lance `tests/test_sur_pc.py` sur un serveur Linux (onglet Actions du dépôt)
-- Pull requests : **/** (liens)
-- Pas de déploiement automatique : le code est copié à la main sur la Pico
+- **Pipeline** : GitHub Actions, workflow « Tests » (`.github/workflows/main.yml`) : à chaque push ou pull request touchant `pico/`, il lance `tests/test_sur_pc.py` sur un serveur Linux (onglet Actions du dépôt)
+- Pull requests : aucune pour l'instant (push direct sur `main`)
+- Site vitrine : workflow `deploy-vitrine.yml` qui le publie sur GitHub Pages à chaque mise à jour
+- Pas de déploiement automatique sur la Pico : le code est copié à la main
 - Gestion du projet : GitHub Project (Kanban, estimations, assignations)
 
 ## 13. RGPD
 
-- Aucune donnée personnelle collectée : pas de compte utilisateur, pas d'historique, pas de statistiques
-- Données stockées sur la machine : recettes, ingrédients, réseaux Wi-Fi (mots de passe), empreinte du PIN
+- Aucune donnée personnelle collectée : pas de compte utilisateur. Les statistiques de service ne comptent que les cocktails servis (pas de date, pas d'identité), remise à zéro possible en mode admin
+- Données stockées sur la machine : recettes, ingrédients, réseaux Wi-Fi (mots de passe), empreinte du PIN, compteurs de cocktails servis, réglage du capteur de verre
 - Le mot de passe Wi-Fi n'est pas envoyé hors de la machine et n'est pas versionné
-- Réflexion juridique (cours de droit) : **/**
+- Réflexion juridique (cours de droit) : pas de compte ni de donnée personnelle, donc RGPD peu concerné ; le Wi-Fi de la machine est protégé par mot de passe.
 
 ## 14. RSE
 
-**/** (réflexions, analyses et actions : cours de Mme Hecquet)
+Matériel réutilisable et peu coûteux ; boîtier et tuyaux réutilisables ; consommation faible (Pico) ; pompes calibrées pour éviter le gaspillage d'ingrédients ; service refusé sans verre. Alcool : machine destinée à un usage responsable, avec un arrêt à tout moment.
 
 ## 15. À mettre en avant
 
-**/** À proposer :
+À mettre en avant :
 - le dosage fiable par calibration des débits
 - le point d'accès automatique avec Wi-Fi multi-réseaux
 - le serveur web écrit pour un microcontrôleur
@@ -462,6 +497,7 @@ Limite connue : un PIN court reste devinable par essais si quelqu'un lit `admin.
 4. Redémarrer la Pico : la console affiche l'adresse à ouvrir (`http://192.168.x.x/` ou `http://cocktail.local/`)
 5. Se connecter au Wi-Fi **Cocktail-Machine** puis ouvrir `http://cocktail.box/` (les réseaux de la maison s'ajoutent ensuite depuis la page `/admin/wifi`)
 6. Changer le PIN par défaut dans le mode administrateur
+7. Capteur de verre (si branché) : mettre `VERRE_ACTIF = True` dans `config.py`, puis dans `/admin/verre`, plateau vide : « Tarer », puis poser un poids connu et « Calibrer »
 
 ## 17. Ressources
 
@@ -483,7 +519,7 @@ Questionnaire en ligne
 | Thomas Charlier | `cocktail.local` : la machine a un nom d'adresse (DNS en point d'accès, mDNS en mode client) | [#112](https://github.com/Zdf667/Projet-Integration/issues/112) | [Vidéo](https://www.youtube.com/watch?v=D78SGXW4Iw4) |
 | Daniel Gokalp | pilotage des 4 pompes cablés aux relais   | [#17](https://github.com/Zdf667/Projet-Integration/issues/17) | [Vidéo](https://youtu.be/qzkqPr1OljI) |
 | Cyril Schweicher | La machine peut se connecter à un wifi local | [#81](https://github.com/Zdf667/Projet-Integration/issues/81) | [Vidéo](https://www.youtube.com/watch?v=zO74_STIf00) |
-| Sofiane Amqrane | **/** | **/** | **/** |
+| Sofiane Amqrane | écran ST7789 et 6 boutons (liste, détail, lancement, STOP, info réseau) | [#75](https://github.com/Zdf667/Projet-Integration/issues/75) | **/** |
 | Nicolas Haulet | **/** | **/** | **/** |
 
 Pour chaque US : démo, description dans le backlog, tâches, commits, explication technique, tests (voir le plan de la vidéo).

@@ -4,9 +4,9 @@ Dates : du 20 octobre 2026 au 9 novembre 2026
 
 ## A. Sprint Planning Meeting
 
-*Étudiant responsable :* Cyril Schweicher
+*Étudiant responsable :* Sofiane Amqrane
 
-Date, heure, personnes présentes, durée : 
+Date : mardi 20 octobre 2026. Présents : toute l'équipe.
 
 - Liste des US choisies :
 
@@ -25,15 +25,15 @@ Date, heure, personnes présentes, durée :
 
 - Total prévu au planning : 54 points (101 heures estimées pour les US).
 - Ajoutée en cours de sprint : l'US personnelle de Thomas ([#112](https://github.com/Zdf667/Projet-Integration/issues/112), 8 points, 4 h estimées), soit 62 points au total.
-- Aspects intéressants du déroulement : **/**
-- Points de désaccord: **/**
+- Aspects intéressants du déroulement : sprint chargé (10 US) mais bien réparti entre les membres, avec le matériel enfin utilisable.
+- Points de désaccord : aucun désaccord important.
 
 ## B. Daily Scrum Meeting
 
-*Étudiant responsable :* Daniel Gokalp
+*Étudiant responsable :* NA
 
 - Communication pendant le sprint : Discord. Les tâches sont suivies dans le GitHub Project et la documentation dans le wiki.
-- Daily Scrum organisés ? Alternatives, moments de rencontre : **/**
+- Daily Scrum organisés ? Pas de daily scrum quotidien : un point rapide à chaque rencontre en cours, le reste par Discord.
 - Le travail a été réparti par fichier : chacun pousse les fichiers de ses user stories, ce qui a limité les conflits dans le dépôt.
 
 ## C. Sprint Review
@@ -65,14 +65,16 @@ Tests : 94 vérifications automatiques sur PC (`tests/test_sur_pc.py`) et un wor
 
 ## D. Sprint Rétrospective
 
-*Étudiant responsable :* Nicolas Haulet
+*Étudiant responsable :* Daniel Gokalp
+
+Date : mardi 10 novembre 2026.
 
 - Déroulement du sprint : les 10 US prévues sont terminées, plus l'US personnelle de Thomas. Une tâche reste ouverte : US3.5F, le test complet de la machine assemblée (cocktail réel, absence de fuite).
 - Vélocité prévue : 54 points et 101 heures estimées ; terminé : 54 points, plus 8 points pour l'US personnelle (62 au total). Les heures réelles ne sont saisies que pour 3 US (US3.3 : 7 h, US4.3 : 5 h, #112 : 4 h), soit 16 h : le reste est à compléter dans le GitHub Project pour comparer avec l'estimation.
 - Écarts relevés dans le Project : l'US4.6 est estimée à 6 h alors que ses 6 tâches totalisent 22 h, et la tâche US2.4A n'a pas d'estimation.
-- Ce qui s'est bien passé : **/**
-- Ce qui devrait être changé et comment : saisir les heures réelles au fil de l'eau, clôturer les tâches avec leur US, et tester sur la vraie machine avant de clore les US matérielles. Autres points : **/**
-- Avis de l'équipe sur les résultats, l'efficacité et les relations dans l'équipe, les méthodes et outils, la productivité : **/**
+- Ce qui s'est bien passé : les 10 US prévues et l'US personnelle sont terminées dans le Project ; pompes, séquenceur, page web et boîtier fonctionnent ensemble.
+- Ce qui devrait être changé et comment : saisir les heures réelles au fil de l'eau, clôturer les tâches avec leur US, et tester sur la vraie machine avant de clore les US matérielles. Autres points : aucun.
+- Avis de l'équipe sur les résultats, l'efficacité et les relations dans l'équipe, les méthodes et outils, la productivité : résultats satisfaisants, bonne entente, Discord, GitHub et le wiki conviennent au projet ; la productivité s'améliore en saisissant les heures au fil de l'eau.
 - Pistes pour le sprint 4 : traiter d'abord la sécurité (US3.4, US5.2) et les messages d'erreur (US4.4), puis l'écran et les boutons (US4.5).
 
 [Retour à l'accueil](Home)

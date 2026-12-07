@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1130" width="1400" height="1130" font-family="Arial, Helvetica, sans-serif">
+<title>One Cocktail – schéma de câblage (Pico 2 W, brochage réel)</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><filter id="s" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1B1F3B" flood-opacity="0.18"/></filter></defs>
+<text x="40" y="48" font-size="30" fill="#1B1F3B" text-anchor="start" font-weight="bold" font-family="Cambria, Georgia, serif">One Cocktail – schéma de câblage</text>
+<text x="40" y="74" font-size="14" fill="#8A90A6" text-anchor="start" font-weight="normal" >Raspberry Pi Pico 2 W vue de dessus, USB en haut : les 40 broches sont à leur place réelle (numéro physique + nom)</text>
+<text x="40" y="94" font-size="14" fill="#8A90A6" text-anchor="start" font-weight="normal" >Vérifié dans le code : aucune broche n'est utilisée deux fois.</text>
+<rect x="520" y="118" width="310" height="654" rx="16" fill="#1B1F3B" filter="url(#s)"/>
+<rect x="637.0" y="104" width="76" height="26" rx="5" fill="#2B3058" stroke="#8A90A6" stroke-width="1.5"/>
+<text x="675.0" y="122" font-size="11" fill="#CADCFC" text-anchor="middle" font-weight="normal" >micro-USB</text>
+<text x="675.0" y="420" font-size="15" fill="#CADCFC" text-anchor="middle" font-weight="normal" >Raspberry Pi</text>
+<text x="675.0" y="452" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold" >Pico 2 W</text>
+<text x="675.0" y="476" font-size="12" fill="#CADCFC" text-anchor="middle" font-weight="normal" >vue de dessus</text>
+<circle cx="520" cy="170" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="174" font-size="12" fill="#8A90B0" text-anchor="start" font-weight="normal" >1 · GP0</text>
+<circle cx="520" cy="200" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="204" font-size="12" fill="#8A90B0" text-anchor="start" font-weight="normal" >2 · GP1</text>
+<circle cx="520" cy="230" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="234" font-size="12" fill="#B8BED6" text-anchor="start" font-weight="normal" >3 · GND</text>
+<circle cx="520" cy="260" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="264" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >4 · GP2</text>
+<circle cx="520" cy="290" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="294" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >5 · GP3</text>
+<circle cx="520" cy="320" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="324" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >6 · GP4</text>
+<circle cx="520" cy="350" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="354" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >7 · GP5</text>
+<circle cx="520" cy="380" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="384" font-size="12" fill="#B8BED6" text-anchor="start" font-weight="normal" >8 · GND</text>
+<circle cx="520" cy="410" r="5" fill="#2EC4B6" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="414" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >9 · GP6</text>
+<circle cx="520" cy="440" r="5" fill="#2EC4B6" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="444" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >10 · GP7</text>
+<circle cx="520" cy="470" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="474" font-size="12" fill="#8A90B0" text-anchor="start" font-weight="normal" >11 · GP8</text>
+<circle cx="520" cy="500" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="504" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >12 · GP9</text>
+<circle cx="520" cy="530" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="534" font-size="12" fill="#B8BED6" text-anchor="start" font-weight="normal" >13 · GND</text>
+<circle cx="520" cy="560" r="5" fill="#FF7A3D" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="564" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >14 · GP10</text>
+<circle cx="520" cy="590" r="5" fill="#FF7A3D" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="594" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >15 · GP11</text>
+<circle cx="520" cy="620" r="5" fill="#FF7A3D" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="624" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >16 · GP12</text>
+<circle cx="520" cy="650" r="5" fill="#FF7A3D" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="654" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >17 · GP13</text>
+<circle cx="520" cy="680" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="684" font-size="12" fill="#B8BED6" text-anchor="start" font-weight="normal" >18 · GND</text>
+<circle cx="520" cy="710" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="714" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >19 · GP14</text>
+<circle cx="520" cy="740" r="5" fill="#FFC145" stroke="#fff" stroke-width="1.5"/>
+<text x="532" y="744" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >20 · GP15</text>
+<circle cx="830" cy="170" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="174" font-size="12" fill="#8A90B0" text-anchor="end" font-weight="normal" >VBUS · 40</text>
+<circle cx="830" cy="200" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="204" font-size="12" fill="#8A90B0" text-anchor="end" font-weight="normal" >VSYS · 39</text>
+<circle cx="830" cy="230" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="234" font-size="12" fill="#B8BED6" text-anchor="end" font-weight="normal" >GND · 38</text>
+<circle cx="830" cy="260" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="264" font-size="12" fill="#8A90B0" text-anchor="end" font-weight="normal" >3V3_EN · 37</text>
+<circle cx="830" cy="290" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="294" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold" >3V3 (OUT) · 36</text>
+<circle cx="830" cy="320" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="324" font-size="12" fill="#8A90B0" text-anchor="end" font-weight="normal" >ADC_VREF · 35</text>
+<circle cx="830" cy="350" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="354" font-size="12" fill="#8A90B0" text-anchor="end" font-weight="normal" >GP28 · 34</text>
+<circle cx="830" cy="380" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="384" font-size="12" fill="#B8BED6" text-anchor="end" font-weight="normal" >AGND · 33</text>
+<circle cx="830" cy="410" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="414" font-size="12" fill="#8A90B0" text-anchor="end" font-weight="normal" >GP27 · 32</text>
+<circle cx="830" cy="440" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="444" font-size="12" fill="#8A90B0" text-anchor="end" font-weight="normal" >GP26 · 31</text>
+<circle cx="830" cy="470" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="474" font-size="12" fill="#8A90B0" text-anchor="end" font-weight="normal" >RUN · 30</text>
+<circle cx="830" cy="500" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="504" font-size="12" fill="#8A90B0" text-anchor="end" font-weight="normal" >GP22 · 29</text>
+<circle cx="830" cy="530" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="534" font-size="12" fill="#B8BED6" text-anchor="end" font-weight="normal" >GND · 28</text>
+<circle cx="830" cy="560" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="564" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold" >GP21 · 27</text>
+<circle cx="830" cy="590" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="594" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold" >GP20 · 26</text>
+<circle cx="830" cy="620" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="624" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold" >GP19 · 25</text>
+<circle cx="830" cy="650" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="654" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold" >GP18 · 24</text>
+<circle cx="830" cy="680" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="684" font-size="12" fill="#B8BED6" text-anchor="end" font-weight="normal" >GND · 23</text>
+<circle cx="830" cy="710" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="714" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold" >GP17 · 22</text>
+<circle cx="830" cy="740" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="818" y="744" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold" >GP16 · 21</text>
+<line x1="200" y1="260" x2="520" y2="260" stroke="#E5484D" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="60" y="248" width="140" height="24" rx="8" fill="#E5484D" filter="url(#s)"/>
+<text x="130" y="265" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >bouton bas</text>
+<circle cx="200" cy="260" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<line x1="200" y1="290" x2="520" y2="290" stroke="#E5484D" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="60" y="278" width="140" height="24" rx="8" fill="#E5484D" filter="url(#s)"/>
+<text x="130" y="295" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >bouton ok</text>
+<circle cx="200" cy="290" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<line x1="200" y1="320" x2="520" y2="320" stroke="#E5484D" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="60" y="308" width="140" height="24" rx="8" fill="#E5484D" filter="url(#s)"/>
+<text x="130" y="325" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >bouton retour</text>
+<circle cx="200" cy="320" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<line x1="200" y1="350" x2="520" y2="350" stroke="#E5484D" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="60" y="338" width="140" height="24" rx="8" fill="#E5484D" filter="url(#s)"/>
+<text x="130" y="355" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >bouton info</text>
+<circle cx="200" cy="350" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<line x1="200" y1="500" x2="520" y2="500" stroke="#E5484D" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="60" y="488" width="140" height="24" rx="8" fill="#E5484D" filter="url(#s)"/>
+<text x="130" y="505" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >bouton haut</text>
+<circle cx="200" cy="500" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<line x1="200" y1="710" x2="520" y2="710" stroke="#E5484D" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="60" y="698" width="140" height="24" rx="8" fill="#E5484D" filter="url(#s)"/>
+<text x="130" y="715" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >bouton stop</text>
+<circle cx="200" cy="710" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="130" y="236" font-size="11" fill="#8A90A6" text-anchor="middle" font-weight="normal" >autre patte de chaque bouton → GND</text>
+<text x="130" y="530" font-size="11" fill="#8A90A6" text-anchor="middle" font-weight="normal" >(résistance de rappel interne activée)</text>
+<rect x="270" y="362" width="150" height="124" rx="12" fill="#2EC4B6" filter="url(#s)"/>
+<text x="325" y="420" font-size="16" fill="#1B1F3B" text-anchor="middle" font-weight="bold" >HX711</text>
+<text x="325" y="439" font-size="12" fill="#1B1F3B" text-anchor="middle" font-weight="normal" >24 bits</text>
+<text x="412" y="384" font-size="12" fill="#1B1F3B" text-anchor="end" font-weight="bold" >GND</text>
+<line x1="420" y1="380" x2="520" y2="380" stroke="#6B7194" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="420" cy="380" r="5" fill="#6B7194" stroke="#fff" stroke-width="1.5"/>
+<text x="412" y="414" font-size="12" fill="#1B1F3B" text-anchor="end" font-weight="bold" >DT</text>
+<line x1="420" y1="410" x2="520" y2="410" stroke="#2EC4B6" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="420" cy="410" r="5" fill="#2EC4B6" stroke="#fff" stroke-width="1.5"/>
+<text x="412" y="444" font-size="12" fill="#1B1F3B" text-anchor="end" font-weight="bold" >SCK</text>
+<line x1="420" y1="440" x2="520" y2="440" stroke="#2EC4B6" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="420" cy="440" r="5" fill="#2EC4B6" stroke="#fff" stroke-width="1.5"/>
+<text x="412" y="470" font-size="12" fill="#1B1F3B" text-anchor="end" font-weight="bold" >VCC</text>
+<line x1="420" y1="466" x2="485" y2="466" stroke="#E5484D" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="420" cy="466" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="428" y="459" font-size="11" fill="#E5484D" text-anchor="start" font-weight="bold" >← 3V3 (pin 36)</text>
+<rect x="60" y="374" width="150" height="80" rx="12" fill="#E3F7F4" filter="url(#s)"/>
+<text x="135.0" y="410.0" font-size="16" fill="#1B1F3B" text-anchor="middle" font-weight="bold" >Cellule de charge</text>
+<text x="135.0" y="429.0" font-size="12" fill="#1B1F3B" text-anchor="middle" font-weight="normal" >E+ E− A+ A−</text>
+<line x1="210" y1="414" x2="270" y2="414" stroke="#2EC4B6" stroke-width="4" stroke-linecap="round"/>
+<rect x="270" y="522" width="150" height="136" rx="12" fill="#FF7A3D" filter="url(#s)"/>
+<text x="325" y="586.0" font-size="16" fill="#1B1F3B" text-anchor="middle" font-weight="bold" >Module relais</text>
+<text x="325" y="605.0" font-size="12" fill="#1B1F3B" text-anchor="middle" font-weight="normal" >4 voies · actif bas</text>
+<text x="412" y="564" font-size="12" fill="#1B1F3B" text-anchor="end" font-weight="bold" >IN1</text>
+<line x1="420" y1="560" x2="520" y2="560" stroke="#FF7A3D" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="420" cy="560" r="5" fill="#FF7A3D" stroke="#fff" stroke-width="1.5"/>
+<text x="412" y="594" font-size="12" fill="#1B1F3B" text-anchor="end" font-weight="bold" >IN2</text>
+<line x1="420" y1="590" x2="520" y2="590" stroke="#FF7A3D" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="420" cy="590" r="5" fill="#FF7A3D" stroke="#fff" stroke-width="1.5"/>
+<text x="412" y="624" font-size="12" fill="#1B1F3B" text-anchor="end" font-weight="bold" >IN3</text>
+<line x1="420" y1="620" x2="520" y2="620" stroke="#FF7A3D" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="420" cy="620" r="5" fill="#FF7A3D" stroke="#fff" stroke-width="1.5"/>
+<text x="412" y="654" font-size="12" fill="#1B1F3B" text-anchor="end" font-weight="bold" >IN4</text>
+<line x1="420" y1="650" x2="520" y2="650" stroke="#FF7A3D" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="420" cy="650" r="5" fill="#FF7A3D" stroke="#fff" stroke-width="1.5"/>
+<text x="345" y="680" font-size="11" fill="#8A90A6" text-anchor="middle" font-weight="normal" >sorties COM / NO → pompes</text>
+<text x="345" y="694" font-size="11" fill="#8A90A6" text-anchor="middle" font-weight="normal" >(câblage de puissance en bas)</text>
+<rect x="270" y="722" width="150" height="62" rx="12" fill="#FFC145" filter="url(#s)"/>
+<text x="325" y="749" font-size="16" fill="#1B1F3B" text-anchor="middle" font-weight="bold" >Ruban LED</text>
+<text x="325" y="768" font-size="12" fill="#1B1F3B" text-anchor="middle" font-weight="normal" >WS2812 · 18 LED</text>
+<text x="345" y="800" font-size="11" fill="#8A90A6" text-anchor="middle" font-weight="normal" >+5 V externe · GND commun</text>
+<circle cx="420" cy="740" r="5" fill="#FFC145" stroke="#fff" stroke-width="1.5"/>
+<line x1="420" y1="740" x2="520" y2="740" stroke="#FFC145" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="445" y="732" width="52" height="16" rx="3" fill="#fff" stroke="#1B1F3B" stroke-width="1.5"/>
+<text x="471" y="744" font-size="11" fill="#1B1F3B" text-anchor="middle" font-weight="bold" >330 Ω</text>
+<text x="412" y="744" font-size="12" fill="#1B1F3B" text-anchor="end" font-weight="bold" >DIN</text>
+<line x1="830" y1="290" x2="890" y2="290" stroke="#E5484D" stroke-width="2.5" stroke-linecap="round"/>
+<text x="898" y="294" font-size="12" fill="#E5484D" text-anchor="start" font-weight="bold" >→ VCC du HX711</text>
+<rect x="900" y="520" width="240" height="250" rx="12" fill="#7B8CDE" filter="url(#s)"/>
+<text x="1020" y="542" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" >Écran ST7789 (SPI0)</text>
+<line x1="830" y1="560" x2="900" y2="560" stroke="#7B8CDE" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="900" cy="560" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="912" y="564" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >BL</text>
+<line x1="830" y1="590" x2="900" y2="590" stroke="#7B8CDE" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="900" cy="590" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="912" y="594" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >RST</text>
+<line x1="830" y1="620" x2="900" y2="620" stroke="#7B8CDE" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="900" cy="620" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="912" y="624" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >MOSI</text>
+<line x1="830" y1="650" x2="900" y2="650" stroke="#7B8CDE" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="900" cy="650" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="912" y="654" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >SCK</text>
+<line x1="830" y1="710" x2="900" y2="710" stroke="#7B8CDE" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="900" cy="710" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="912" y="714" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >CS</text>
+<line x1="830" y1="740" x2="900" y2="740" stroke="#7B8CDE" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="900" cy="740" r="5" fill="#7B8CDE" stroke="#fff" stroke-width="1.5"/>
+<text x="912" y="744" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold" >DC</text>
+<text x="1020" y="684" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="normal" >VCC / GND : selon la fiche du module</text>
+<g transform="translate(0,170)">
+<line x1="40" y1="690" x2="1360" y2="690" stroke="#D5D9E4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="40" y="715" font-size="20" fill="#1B1F3B" text-anchor="start" font-weight="bold" font-family="Cambria, Georgia, serif">Câblage de puissance d'une pompe (identique pour les 4 relais)</text>
+<rect x="40" y="750" width="200" height="130" rx="12" fill="#F2F4F8" filter="url(#s)"/>
+<text x="140.0" y="811.0" font-size="16" fill="#1B1F3B" text-anchor="middle" font-weight="bold" >Alimentation</text>
+<text x="140.0" y="830.0" font-size="12" fill="#1B1F3B" text-anchor="middle" font-weight="normal" >des pompes</text>
+<rect x="40" y="750" width="200" height="130" rx="12" fill="none" stroke="#8A90A6" stroke-width="1.5"/>
+<circle cx="240" cy="785" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="228" y="789" font-size="18" fill="#E5484D" text-anchor="end" font-weight="bold" >+</text>
+<circle cx="240" cy="845" r="5" fill="#1B1F3B" stroke="#fff" stroke-width="1.5"/>
+<text x="228" y="850" font-size="20" fill="#1B1F3B" text-anchor="end" font-weight="bold" >−</text>
+<rect x="380" y="750" width="200" height="95" rx="12" fill="#FF7A3D" filter="url(#s)"/>
+<text x="480.0" y="802.5" font-size="16" fill="#1B1F3B" text-anchor="middle" font-weight="bold" >Relais n</text>
+<circle cx="380" cy="785" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="392" y="789" font-size="12" fill="#1B1F3B" text-anchor="start" font-weight="bold" >COM</text>
+<circle cx="580" cy="785" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="568" y="789" font-size="12" fill="#1B1F3B" text-anchor="end" font-weight="bold" >NO</text>
+<text x="480" y="832" font-size="12" fill="#1B1F3B" text-anchor="middle" font-weight="normal" >NC : non utilisé</text>
+<rect x="720" y="750" width="200" height="130" rx="12" fill="#E3F7F4" filter="url(#s)"/>
+<text x="820.0" y="820.0" font-size="16" fill="#1B1F3B" text-anchor="middle" font-weight="bold" >Pompe n</text>
+<text x="820" y="792" font-size="12" fill="#1B1F3B" text-anchor="middle" font-weight="normal" >moteur de pompe</text>
+<circle cx="720" cy="785" r="5" fill="#E5484D" stroke="#fff" stroke-width="1.5"/>
+<text x="732" y="789" font-size="18" fill="#1B1F3B" text-anchor="start" font-weight="bold" >+</text>
+<circle cx="720" cy="845" r="5" fill="#1B1F3B" stroke="#fff" stroke-width="1.5"/>
+<text x="732" y="850" font-size="20" fill="#1B1F3B" text-anchor="start" font-weight="bold" >−</text>
+<line x1="240" y1="785" x2="380" y2="785" stroke="#E5484D" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="580" y1="785" x2="720" y2="785" stroke="#E5484D" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="720" y1="845" x2="240" y2="845" stroke="#1B1F3B" stroke-width="3.5" stroke-linecap="round"/>
+<text x="480" y="865" font-size="12" fill="#8A90A6" text-anchor="middle" font-weight="normal" >retour direct vers le −, sans passer par le relais</text>
+<line x1="480" y1="734" x2="480" y2="750" stroke="#FF7A3D" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="480,750 474,740 486,740" fill="#FF7A3D"/>
+<text x="492" y="746" font-size="12" fill="#FF7A3D" text-anchor="start" font-weight="bold" >IN du relais ← GPIO (GP10 à GP13)</text>
+<rect x="980" y="735" width="380" height="175" rx="12" fill="#FFF4EC" filter="url(#s)"/>
+<rect x="980" y="735" width="380" height="175" rx="12" fill="none" stroke="#FF7A3D" stroke-width="1.5"/>
+<text x="1000" y="764" font-size="16" fill="#FF7A3D" text-anchor="start" font-weight="bold" >Si la pompe tourne tout le temps</text>
+<text x="1000" y="792" font-size="13" fill="#1B1F3B" text-anchor="start" font-weight="normal" >① Le fil pompe doit être sur NO, pas sur NC.</text>
+<text x="1000" y="814" font-size="13" fill="#1B1F3B" text-anchor="start" font-weight="normal" >② LED du relais allumée en permanence : l'entrée</text>
+<text x="1000" y="836" font-size="13" fill="#1B1F3B" text-anchor="start" font-weight="normal" >    est tenue basse (module en 5 V, signal 3,3 V).</text>
+<text x="1000" y="858" font-size="13" fill="#1B1F3B" text-anchor="start" font-weight="normal" >    Essayer Pin.OPEN_DRAIN ou alimenter la logique en 3V3.</text>
+<text x="1000" y="880" font-size="13" fill="#1B1F3B" text-anchor="start" font-weight="normal" >③ COM–NO fermé relais coupé : contact collé, à changer.</text>
+<text x="40" y="935" font-size="13" fill="#8A90A6" text-anchor="start" font-weight="normal" >HX711 en 3V3 uniquement (en 5 V, la sortie DT enverrait 5 V sur la Pico) · ruban LED en 5 V externe, masse commune avec la Pico.</text>
+<text x="40" y="957" font-size="13" fill="#8A90A6" text-anchor="start" font-weight="normal" >Alimentations des modules relais et écran : voir la fiche de chaque module (VCC / GND), non détaillées ici.</text>
+</g>
+</svg>
