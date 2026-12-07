@@ -171,7 +171,7 @@ Outils : Thonny (envoi du code sur la Pico), GitHub (dépôt, Project, wiki, Act
 - Sprint 2 : du 6 au 15 octobre 2026 : 9 US, 22,5 points (63 h estimées), toutes terminées. Voir [Sprint 2](Sprint-2)
 - Sprint 3 : du 20 octobre au 9 novembre 2026 : 10 US, 54 points (101 h estimées), plus l'US personnelle #112 (8 points), soit 62 points. Pompes, séquenceur, page de service, suivi et LED, mode admin, nettoyage, réseau, ébauche de la machine. Toutes terminées (test complet de la machine à finir). Voir [Sprint 3](Sprint-3)
 - Sprint 4 : du 10 au 24 novembre 2026. 8 US, 36 points : écran et boutons, messages d'erreur, détection du verre, mise à jour depuis le serveur, statistiques, service en parallèle, recettes non réalisables, filtre par ingrédient. Voir [Sprint 4](Sprint-4)
-- Sprint 5 : du 24 novembre au 8 décembre 2026. Prévu dans le Project : arrêt d'urgence, protection contre les fuites, alerte « presque vide », finition de la machine (18 points). Voir [Sprint 5](Sprint-5)
+- Sprint 5 : du 24 novembre au 8 décembre 2026. Prévu dans le Project : arrêt d'urgence, protection contre les fuites, alerte « presque vide », finition de la machine (30 points). Voir [Sprint 5](Sprint-5)
 - Démo : tests de bout en bout, bonus, préparation de la présentation
 
 ## 6. Technologies
