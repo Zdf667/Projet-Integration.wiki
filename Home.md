@@ -520,7 +520,7 @@ Questionnaire en ligne
 | Daniel Gokalp | pilotage des 4 pompes cablés aux relais   | [#17](https://github.com/Zdf667/Projet-Integration/issues/17) | [Vidéo](https://youtu.be/qzkqPr1OljI) |
 | Cyril Schweicher | La machine peut se connecter à un wifi local | [#81](https://github.com/Zdf667/Projet-Integration/issues/81) | [Vidéo](https://www.youtube.com/watch?v=zO74_STIf00) |
 | Sofiane Amqrane | écran ST7789 et 6 boutons (liste, détail, lancement, STOP, info réseau) | [#75](https://github.com/Zdf667/Projet-Integration/issues/75) | [Vidéo](https://youtu.be/o_bwkOW52kQ) |
-| Nicolas Haulet | mode de nettoyage administrateur | [#25](https://github.com/Zdf667/Projet-Integration/issues/25)| **/** |
+| Nicolas Haulet | mode de nettoyage administrateur | [#25](https://github.com/Zdf667/Projet-Integration/issues/25)| [Vidéo](https://www.youtube.com/watch?v=O585H-1aDUQ) |
 
 Pour chaque US : démo, description dans le backlog, tâches, commits, explication technique, tests (voir le plan de la vidéo).
 
