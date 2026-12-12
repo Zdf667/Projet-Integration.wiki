@@ -532,3 +532,8 @@ Pour chaque US : démo, description dans le backlog, tâches, commits, explicati
 
 
 Lien vers le site de vente : [ici](https://zdf667.github.io/Projet-Integration/)
+
+Notre page sur google lighthouse : 
+
+<img width="823" height="800" alt="image" src="https://github.com/user-attachments/assets/1b967711-0b87-4a20-bd8d-d2592f8dac2e" />
+
