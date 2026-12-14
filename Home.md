@@ -529,7 +529,7 @@ Pour chaque US : démo, description dans le backlog, tâches, commits, explicati
 ### Vidéos
 
 - Vidéo commune de 2 à 3 minutes (Teams) : **/**
-- Vidéo promotionnelle : [voir la vidéo](https://youtube.com/shorts/JraB_fAZf0w?is=GlAPM2KhVsL7NvMz)
+- Vidéo promotionnelle : [voir la vidéo](https://drive.google.com/file/d/1Hp0yOAe3ZFsNZcQJiDr2UQYIby-U0WrZ/view?usp=sharing)
 
 *Remarque : la vidéo promotionnelle peut être inaccessible pour cause de droits d'auteur.*
 
