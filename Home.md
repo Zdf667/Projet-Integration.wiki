@@ -526,9 +526,39 @@ Pour chaque US : démo, description dans le backlog, tâches, commits, explicati
 
 ## 20. Vidéo et screenshots du projet
 
+### Vidéos
+
 - Vidéo commune de 2 à 3 minutes (Teams) : **/**
-- Screenshots et photos (5 à 15) : **/**
+- Vidéo promotionnelle : [voir la vidéo](https://youtube.com/shorts/JraB_fAZf0w?is=GlAPM2KhVsL7NvMz)
 
+*Remarque : la vidéo promotionnelle peut être inaccessible pour cause de droits d'auteur.*
 
+### Screenshots et photos du projet
 
-Lien vers le site de vente : [ici](https://zdf667.github.io/Projet-Integration/)
+**Interface de la machine**
+
+| Mode utilisateur | Mode administrateur |
+|:---:|:---:|
+| ![Mode utilisateur](images/mode_USER.png) | ![Mode administrateur](images/mode_ADMIN.png) |
+| Choix du cocktail | Gestion de la machine |
+
+**Photos des tests de pompes**
+
+| Montage 1 | Montage 2 | Montage 3 |
+|:---:|:---:|:---:|
+| ![Test pompes 1](images/photo_test_pompes_1.jpg) | ![Test pompes 2](images/photo_test_pompes_2.jpg) | ![Test pompes 3](images/photo_test_pompes_3.jpg) |
+
+**Schémas**
+
+| Hydraulique | Électronique |
+|:---:|:---:|
+| ![Schéma hydraulique](images/schema_hydraulique.png) | ![Schéma électronique](images/schema_electronique.png) |
+
+![Schéma d'architecture logicielle](images/schema_architecture.png)
+
+*Architecture logicielle de la machine.*
+
+### Site de vente et Lighthouse
+
+- Lien vers le site de vente : [ici](https://zdf667.github.io/Projet-Integration/)
+- Notre page sur Google Lighthouse : **/**
